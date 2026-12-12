@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-12",
+ "source": "app.dinarchi.com",
+ "read_at": "2026-12-12T08:45:25+00:00",
+ "usd": {
+  "erbil": {
+   "value": 168100,
+   "delta": 0,
+   "observed_at": "2026-12-12T08:30:16+00:00",
+   "board_value": 168100,
+   "app_delta": 0,
+   "prev_close": 168100,
+   "prev_date": "2026-12-10"
+  },
+  "baghdad": {
+   "value": 168000,
+   "delta": 0,
+   "observed_at": "2026-12-11T16:22:49+00:00",
+   "board_value": 168000,
+   "app_delta": 0,
+   "prev_close": 168000,
+   "prev_date": "2026-12-11"
+  }
+ },
+ "gold": {
+  "24": {
+   "value": 1032000,
+   "delta": 14250,
+   "observed_at": "2026-12-12T08:39:01+00:00"
+  },
+  "21": {
+   "value": 903000,
+   "delta": 12500,
+   "observed_at": "2026-12-12T08:39:01+00:00"
+  },
+  "18": {
+   "value": 775000,
+   "delta": 11750,
+   "observed_at": "2026-12-12T08:39:01+00:00"
+  }
+ },
+ "cur": {
+  "EUR": {
+   "value": 181880,
+   "delta": -590,
+   "observed_at": "2026-12-12T08:33:29.849838+00:00"
+  },
+  "GBP": {
+   "value": 217810,
+   "delta": -940,
+   "observed_at": "2026-12-12T08:33:29.850008+00:00"
+  },
+  "TRY": {
+   "value": 3283,
+   "delta": -7,
+   "observed_at": "2026-12-12T08:33:29.850151+00:00"
+  },
+  "JPY": {
+   "value": 1042,
+   "delta": 1,
+   "observed_at": "2026-12-12T08:33:29.851079+00:00"
+  }
+ },
+ "xau_usd": 3731
+}
